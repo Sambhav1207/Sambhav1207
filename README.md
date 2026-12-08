@@ -5,7 +5,7 @@
 
 - 📫 How to reach me **guptasambhav1207@gmail.com**
 
-- 📄 Know about my experiences [My CV](https://drive.google.com/file/d/1Be2UNAa2FngOgDXDIy0RVxA3QybbcBrZ/view?usp=sharing)
+- 📄 Know about my experiences [My CV](https://drive.google.com/file/d/1Hu4znyy7cH_xN4e09DfWBWOSZY_K21TA/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
